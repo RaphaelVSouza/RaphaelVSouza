@@ -6,27 +6,6 @@ I build and modernize business systems with .NET, React and SQL Server. I have 5
 
 [LinkedIn](https://linkedin.com/in/raphaelvieiradev) · [Email](mailto:raphael5254@outlook.com)
 
-## Professional highlight
-
-**From .NET Framework 4.8.1 to .NET 11**
-
-I led the migration of an athlete management system with multiple modules and complex business rules. My work included:
-
-- Planning the migration
-- Moving APIs and UI to ASP.NET Core
-- Moving data access to EF Core
-- Setting up tests, CI/CD and Docker
-
-*The code is private, but I'm happy to discuss the technical decisions.*
-
-## Featured projects
-
-### [caipora](https://github.com/RaphaelVSouza/caipora)
-
-Maps a Git repository's architecture into JSON and an offline HTML report, with search and complexity filters. It has zero runtime dependencies.
-
-TypeScript, Node.js
-
 ## Tech stack
 
 | Area | Tools |
